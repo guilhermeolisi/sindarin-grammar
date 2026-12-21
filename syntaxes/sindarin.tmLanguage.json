@@ -213,7 +213,7 @@
     },
     "property-list": {
       "name": "entity.name.variable.property.sin",
-      "match": "(?i)(?:\\b)(cycles|derivationbothside|stabilization|rapidyrecalcule|calculeprofileinpeak|dynamiclambda|managehighcorrelation|highcorrelationlimit|structurefactorthreshold|finalpolish|collinearityanalysis|restraintweight|correctiontype|spillovertype|enableintensity|enableshift|centeredinmiddle|cutoff|zero|displacement|monochromatortwotheta|monochromator|temperature|usystematic|polarization|variableslit|incidentangle|specimenthickness|specimenthicknessmuabs|absorptionfunction|useanomalousscattering|fftresolution|profilexmax|convolutionxmax|convolutionsmax|weightpoint|compositionshape|scale|k|specimenangle|nox|shift|multiplicity|z|origin|convolutiontype|angulardependency|shape|direction|seconddirection|width|tau|ksphere|relativemu|distributiontype|meanstandarddeviation)(?:\\b)"
+      "match": "(?i)(?:\\b)(cycles|derivationbothside|stabilization|rapidyrecalcule|calculeprofileinpeak|dynamiclambda|managehighcorrelation|highcorrelationlimit|structurefactorthreshold|finalpolish|collinearityanalysis|restraintweight|correctiontype|spillovertype|enableintensity|enableshift|detectordistance|centeredinmiddle|cutoff|zero|displacement|monochromatortwotheta|monochromator|temperature|usystematic|polarization|variableslit|incidentangle|specimenthickness|specimenthicknessmuabs|absorptionfunction|useanomalousscattering|fftresolution|profilexmax|convolutionxmax|convolutionsmax|weightpoint|compositionshape|scale|k|specimenangle|nox|shift|multiplicity|z|origin|convolutiontype|angulardependency|shape|direction|seconddirection|width|tau|ksphere|relativemu|distributiontype|meanstandarddeviation)(?:\\b)"
     },
     "enum-list": {
       "name": "entity.name.type.enum.sin",
