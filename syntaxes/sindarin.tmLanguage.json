@@ -217,7 +217,7 @@
     },
     "enum-list": {
       "name": "entity.name.type.enum.sin",
-      "match": "(?i)(?:\\b)(null|none|marquardt|damping|fft|numerical|sphere|ellipsoidal|marchdollase|cylinder|cube|tetrahedron|octahedron|jarvinen|lognormal|gamma|york|unit|inversey|inversee|weight|sinlike|quadraticlike|fpalike|bfgs|cuboid|popa|off|reactive|preventive|ellipsoid|suortti|pitschke|linear|exact|trapezoidal|gaussian|skewgaussian|exponential|box)(?:\\b)"
+      "match": "(?i)(?:\\b)(null|none|marquardt|damping|fft|numerical|sphere|ellipsoidal|marchdollase|cylinder|cube|tetrahedron|octahedron|jarvinen|lognormal|gamma|york|unit|inversey|inversee|weight|sinlike|fpalike|bfgs|cuboid|popa|off|reactive|preventive|ellipsoid|suortti|pitschke|linear|exact|trapezoidal|gaussian|skewgaussian|exponential|box|toraya)(?:\\b)"
     },
     "function": {
       "begin": "(?i)(?:\\b)([a-z_][a-z0-9_]*)(?=\\()",
